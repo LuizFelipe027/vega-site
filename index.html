@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vega para lojas</title>
-<meta name="claude:search" content="Landing page do Vega, sistema de gestão para distribuidoras de bebidas e lojas: caixa (PDV), comandas, kits, estoque com sugestão de compra, metas de vendas e compras de fornecedores. Página escura com a estrela da marca, telas do sistema com bebidas de exemplo, planos e chamada para teste grátis. Parece o site de um SaaS de varejo.">
+<meta name="claude:search" content="Landing page do Vega, sistema de gestão para distribuidoras de bebidas e lojas: caixa (PDV), comandas, kits, estoque com sugestão de compra, metas de vendas e compras de fornecedores. Página escura com a estrela da marca, prints do sistema com bebidas de exemplo, planos e chamada para teste grátis. Parece o site de um SaaS de varejo.">
 <meta name="description" content="Vega é o sistema de gestão para distribuidoras de bebidas e lojas: caixa rápido, comandas, copão como kit, estoque com sugestão de compra e metas de vendas, direto no navegador.">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +20,7 @@ h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;letter-spacing:-.01em}
 h3{font-size:19px;font-weight:700}
 p{margin:0}
 a{color:inherit}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 .band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
 .in{max-width:1200px;margin:0 auto}
 .lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:60ch}
@@ -51,7 +51,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .frame{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0e0d13;box-shadow:0 30px 80px rgba(0,0,0,.55)}
 .frame .bar{display:flex;gap:6px;padding:10px 12px;background:#1c1b24}
 .frame .bar i{width:10px;height:10px;border-radius:50%;background:#3a3848}
-.float{position:absolute;right:-12px;bottom:-34px;width:38%;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.float{position:absolute;right:-16px;bottom:-40px;width:30%;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.6)}
 @media(max-width:860px){.hero .in{grid-template-columns:1fr}.float{right:8px;bottom:-24px}}
 
 /* faixa */
@@ -116,47 +116,11 @@ footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
 footer .in{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
 footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
 
-/* telas montadas no estilo do app */
-.app{display:grid;grid-template-columns:104px minmax(0,1fr);background:#eef0f4;color:#111827;font-size:12px;line-height:1.35;min-height:330px}
-.app .sb{background:#0d0d12;color:#cbd5e1;padding:12px 8px;display:flex;flex-direction:column;gap:4px}
-.app .sb b{color:#60a5fa;font:800 15px Montserrat,sans-serif;margin:0 6px 10px}
-.app .sb span{padding:6px 8px;border-radius:7px}
-.app .sb .on{background:var(--vi);color:#fff}
-.app .mn{padding:12px;display:grid;gap:10px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-content:start}
-.pn{background:#0f172a;color:#e5e7eb;border-radius:10px;padding:12px}
-.pn h4{margin:0 0 8px;font:700 13px Inter,sans-serif;color:#fff}
-.pn .q{border:1px solid #3b82f6;border-radius:7px;padding:7px 9px;color:#94a3b8;margin-bottom:8px}
-.pn .og{background:#1e293b;border-radius:7px;padding:7px 9px;color:#bfdbfe;margin-bottom:8px}
-.it{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-top:1px solid #1f2937}.it b,.kv span,.ln b{white-space:nowrap}
-.it small{display:block;color:#94a3b8;font-size:11px}
-.kv{display:flex;justify-content:space-between;padding:3px 0;color:#cbd5e1}
-.tot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #334155;margin-top:6px;padding-top:8px;font-weight:600}
-.tot b{color:#34d399;font:800 19px Montserrat,sans-serif}
-.pay{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
-.pay span{border:1px solid #334155;border-radius:7px;padding:6px;text-align:center;color:#cbd5e1}
-.pay .on{border-color:#34d399;color:#fff;background:#064e3b}
-.fin{margin-top:10px;background:#059669;color:#fff;text-align:center;border-radius:8px;padding:9px;font-weight:600}
-.done{position:absolute;right:-16px;bottom:-56px;width:min(210px,42%);background:#fff;color:#111827;border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6);font-size:12px}
-.done .t{background:#059669;color:#fff;text-align:center;padding:12px 8px;font:700 14px Inter,sans-serif}
-.done .b{padding:10px 12px}
-.done .bt{margin-top:8px;background:#059669;color:#fff;text-align:center;border-radius:7px;padding:7px}
-.lc{background:#fff;border-radius:10px;padding:12px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
-.lc h4{margin:0 0 4px;font:700 13px Inter,sans-serif}
-.lc p{color:#6b7280;font-size:11px;margin-bottom:8px}
-.ln{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;margin-top:6px}
-.ln small{display:block;color:#6b7280;font-size:11px}
-.ln.g{background:#ecfdf5}.ln.r{background:#fef2f2}.ln.w{background:#f9fafb;border:1px solid #e5e7eb}
-.pill{border-radius:99px;padding:2px 8px;font-size:11px;font-weight:600;white-space:nowrap}
-.pill.g{background:#a7f3d0;color:#065f46}.pill.r{background:#fecaca;color:#991b1b}.pill.v{background:#ede9fe;color:#5b21b6}
-.vg{display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));gap:4px;font-size:11px;margin-top:8px;text-align:center}
-.vg span{background:#f3f4f6;border-radius:6px;padding:5px 2px}.vg .h{background:none;color:#6b7280;font-weight:600}
-@media(max-width:600px){.app{grid-template-columns:1fr}.app .sb{display:none}.app .mn{grid-template-columns:1fr}.done{right:6px}}
 /* para quem é */
 .who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
 .who>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:16px;align-content:start}
 .who h3{font-size:24px}
 .who ul{margin:0;padding-left:20px;color:var(--mute);display:grid;gap:6px}
-.who .lc{color:#111827}
 .ex{font-size:13px;color:var(--mute);margin-top:14px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -192,23 +156,8 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
       <small>Funciona no navegador do computador, sem instalar nada.</small>
     </div>
     <div class="shot">
-      <div class="frame"><div class="bar"><i></i><i></i><i></i></div>
-        <div class="app" role="img" aria-label="Caixa do Vega fechando a comanda da mesa 4 com Cerveja Latão e Copão de Gin, total R$ 100,00 no Pix">
-          <div class="sb"><b>Vega</b><span>Dashboard</span><span class="on">Caixa (PDV)</span><span>Comandas</span><span>Produtos</span><span>Estoque</span><span>Metas</span></div>
-          <div class="mn">
-            <div class="pn"><h4>PDV Vega</h4><div class="q">Digite nome, SKU ou código</div><div class="og">Venda da comanda #12 · Mesa 4</div>
-              <div class="it"><div>Cerveja Latão 473ml<small>6 × R$ 10,00</small></div><b>R$ 60,00</b></div>
-              <div class="it"><div>Copão de Gin <span class="pill v">kit</span><small>2 × R$ 20,00 · gin, energético, gelo, copo</small></div><b>R$ 40,00</b></div>
-            </div>
-            <div class="pn"><h4>Resumo da venda</h4>
-              <div class="kv"><span>Itens</span><span>8</span></div><div class="kv"><span>Subtotal</span><span>R$ 100,00</span></div><div class="kv"><span>Desconto</span><span>R$ 0,00</span></div>
-              <div class="tot"><span>Total</span><b>R$ 100,00</b></div>
-              <div class="pay"><span>Dinheiro</span><span class="on">Pix</span><span>Débito</span><span>Crédito</span></div>
-              <div class="fin">Finalizar venda</div>
-            </div>
-          </div>
-        </div></div>
-      <div class="done" aria-hidden="true"><div class="t">Venda concluída</div><div class="b"><div class="kv" style="color:#374151"><span>Total</span><b>R$ 100,00</b></div><div class="kv" style="color:#374151"><span>Pagamento</span><span>Pix</span></div><div class="bt">Imprimir comprovante</div></div></div>
+      <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/pdv.webp" alt="Caixa do Vega fechando a comanda #12 da Mesa 4: 6 Cerveja Latão e 2 Copão de Gin, total R$ 100,00 no Pix" width="1400" height="976"></div>
+      <img class="float" src="img/venda.webp" alt="Venda concluída no Vega" width="600" height="654">
     </div>
   </div>
 </header>
@@ -236,18 +185,14 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
     <div class="who">
       <div><h3>Distribuidoras e adegas</h3>
         <ul><li>Comanda por mesa e venda no balcão no mesmo caixa</li><li>Copão e combos como kit, com baixa de cada insumo</li><li>Varejo e atacado no mesmo produto</li><li>Sugestão de compra pelo giro da semana</li></ul>
-        <div class="lc"><h4>Copão de Gin · R$ 20,00</h4><p>Kit com 4 componentes</p>
-          <div class="ln w"><span>Gin 50ml</span><span>1×</span></div><div class="ln w"><span>Energético 250ml</span><span>1×</span></div><div class="ln w"><span>Gelo de coco</span><span>1×</span></div><div class="ln w"><span>Copo 700ml</span><span>1×</span></div></div>
+        <div class="frame"><img src="img/copao.webp" alt="Copão de Gin no caixa, com os componentes do kit listados" loading="lazy" width="700" height="633"></div>
       </div>
       <div><h3>Lojas de roupa</h3>
         <ul><li>Tamanhos e cores em cada produto, com estoque por variação</li><li>Marcas e coleções para organizar o catálogo</li><li>Kits de peças, como camiseta e boné</li><li>Vale-troca direto no caixa</li></ul>
-        <div class="lc"><h4>Camiseta Básica · R$ 59,90</h4><p>Estoque por tamanho e cor</p>
-          <div class="vg"><span class="h"></span><span class="h">P</span><span class="h">M</span><span class="h">G</span><span class="h">GG</span>
-          <span class="h">Preta</span><span>4</span><span>7</span><span>5</span><span>2</span>
-          <span class="h">Branca</span><span>3</span><span>6</span><span>4</span><span>1</span></div></div>
+        <div class="frame"><img src="img/grade.webp" alt="Grade de tamanhos e cores da Camiseta Básica no caixa do Vega" loading="lazy" width="1000" height="803"></div>
       </div>
     </div>
-    <p class="ex">Telas ilustrativas, com produtos e valores de exemplo.</p>
+    <p class="ex">Prints reais do Vega, com produtos e valores de exemplo.</p>
   </div>
 </section>
 
@@ -263,17 +208,7 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
           <li><b>Desconto, acréscimo, vale-troca</b> e pagamento dividido em duas formas.</li>
         </ul>
       </div>
-      <div class="frame"><div class="bar"><i></i><i></i><i></i></div>
-        <div class="app" role="img" aria-label="Tela de comandas abertas do Vega">
-          <div class="sb"><b>Vega</b><span>Dashboard</span><span>Caixa (PDV)</span><span class="on">Comandas</span><span>Produtos</span><span>Estoque</span><span>Metas</span></div>
-          <div class="mn" style="grid-template-columns:1fr">
-            <div class="lc"><h4>Comandas abertas</h4><p>3 comandas · R$ 190,00 em aberto</p>
-              <div class="ln w"><div><b>#12 · Mesa 4</b><small>6 Cerveja Latão · 2 Copão de Gin</small></div><b>R$ 100,00</b></div>
-              <div class="ln w"><div><b>#13 · Balcão</b><small>3 Cerveja Latão</small></div><b>R$ 30,00</b></div>
-              <div class="ln w"><div><b>#14 · Mesa 7</b><small>3 Copão de Gin</small></div><b>R$ 60,00</b></div>
-            </div>
-          </div>
-        </div></div>
+      <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/comandas.webp" alt="Comandas abertas no Vega, com a comanda #12 da Mesa 4 somando R$ 100,00" width="1400" height="753" loading="lazy"></div>
     </div>
     <div class="row rev">
       <div class="txt">
@@ -284,7 +219,7 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
           <li><b>Veja dia a dia</b> se a loja ficou acima ou abaixo do esperado.</li>
         </ul>
       </div>
-      <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/metas.jpg" alt="Tela de metas de vendas do Vega" loading="lazy" width="800" height="527"></div>
+      <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/metas.webp" alt="Meta de vendas de R$ 40.000 no Vega, com domingo sem meta e meta diária recalculada" loading="lazy" width="1400" height="700"></div>
     </div>
     <div class="row">
       <div class="txt">
@@ -295,22 +230,7 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
           <li><b>Pedidos de compra</b> por fornecedor, com desconto e acréscimo, e importação de XML da nota.</li>
         </ul>
       </div>
-      <div class="frame"><div class="bar"><i></i><i></i><i></i></div>
-        <div class="app" role="img" aria-label="Painel do Vega com alerta de estoque baixo e sugestão de compra de bebidas">
-          <div class="sb"><b>Vega</b><span class="on">Dashboard</span><span>Caixa (PDV)</span><span>Comandas</span><span>Produtos</span><span>Estoque</span><span>Compras</span></div>
-          <div class="mn">
-            <div class="lc"><h4>Estoque baixo</h4><p>Produtos abaixo do mínimo</p>
-              <div class="ln r"><div>Gin 1L<small>mínimo 6</small></div><span class="pill r">2 un</span></div>
-              <div class="ln r"><div>Energético 2L<small>mínimo 10</small></div><span class="pill r">4 un</span></div>
-              <div class="ln r"><div>Copo 700ml<small>mínimo 50</small></div><span class="pill r">18 un</span></div>
-            </div>
-            <div class="lc"><h4>Bom comprar hoje</h4><p>Pelo giro dos últimos 90 dias</p>
-              <div class="ln g"><div>Cerveja Latão 473ml<small>em estoque: 12</small></div><span class="pill g">comprar 48</span></div>
-              <div class="ln g"><div>Gin 1L<small>em estoque: 2</small></div><span class="pill g">comprar 6</span></div>
-              <div class="ln g"><div>Gelo de coco<small>em estoque: 20</small></div><span class="pill g">comprar 60</span></div>
-            </div>
-          </div>
-        </div></div>
+      <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/reposicao.webp" alt="Alerta de estoque baixo e sugestão Bom comprar hoje com gin, kit de latão e copão" width="1400" height="580" loading="lazy"></div>
     </div>
   </div>
 </section>
