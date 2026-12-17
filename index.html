@@ -90,6 +90,8 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .plan .tag{align-self:flex-start;font-size:13px;font-weight:600;color:#fff;background:var(--vi);border-radius:99px;padding:3px 10px;margin-bottom:12px}
 .plan .price{font:800 30px Montserrat,sans-serif;margin:14px 0 4px}
 .plan .price span{font:500 15px Inter,sans-serif;color:var(--mute)}
+.plan .launch{margin-top:12px;font-size:14px;font-weight:600;color:var(--cy)}
+.plan .launch+.price{margin-top:2px}
 .plan .yr{font-size:14px;color:var(--mute)}
 .plan ul{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:9px;font-size:15px;color:var(--mute)}
 .plan li{padding-left:24px;position:relative}
@@ -322,13 +324,13 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
     `<div class="f"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
 
   const plans = [
-    ['Essencial','R$ 199,90','R$ 2.038,98',false,['PDV completo','Estoque em tempo real','Catálogo e precificação','Clientes e categorias','Histórico de vendas e comprovantes']],
-    ['Profissional','R$ 249,90','R$ 2.548,98',true,['Tudo do Essencial','Comandas simultâneas','Canais de venda (balcão, iFood e outros)','Usuários e operadores de caixa','Histórico com filtros avançados','Suporte prioritário']],
-    ['Premium','R$ 299,90','R$ 3.058,98',false,['Tudo do Profissional','Sugestão inteligente de reposição','Custos fixos e vencimentos','Metas de vendas','Relatórios de faturamento','Suporte VIP']]
+    ['Essencial','R$ 199,90','R$ 2.038,98',false,'',['PDV completo','Estoque em tempo real','Catálogo e precificação','Clientes e categorias','Histórico de vendas e comprovantes']],
+    ['Profissional','R$ 249,90','R$ 2.548,98',true,'R$ 199,90',['Tudo do Essencial','Comandas simultâneas','Canais de venda (balcão, iFood e outros)','Usuários e operadores de caixa','Histórico com filtros avançados','Suporte prioritário']],
+    ['Premium','R$ 299,90','R$ 3.058,98',false,'',['Tudo do Profissional','Sugestão inteligente de reposição','Custos fixos e vencimentos','Metas de vendas','Relatórios de faturamento','Suporte VIP']]
   ];
-  document.getElementById('plans').innerHTML = plans.map(([n,p,a,hi,l]) =>
+  document.getElementById('plans').innerHTML = plans.map(([n,p,a,hi,lc,l]) =>
     `<div class="plan${hi?' hi':''}">${hi?'<span class="tag">Recomendado</span>':''}<h3>${n}</h3>
-     <div class="price">${p}<span> /mês</span></div><div class="yr">ou ${a} por ano</div>
+     ${lc?`<div class="launch">Preço de lançamento</div><div class="price">${lc}<span> /mês nos 3 primeiros meses</span></div><div class="yr">depois ${p}/mês · ou ${a} por ano</div>`:`<div class="price">${p}<span> /mês</span></div><div class="yr">ou ${a} por ano</div>`}
      <ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>
      <a class="btn ${hi?'p':'g'}" href="https://app.vegasistema.com.br/register">Testar 15 dias grátis</a></div>`).join('');
 
