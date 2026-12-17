@@ -84,7 +84,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .step p{color:var(--mute);margin-top:8px}
 
 /* planos */
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;align-items:stretch}
+.plans{display:grid;grid-template-columns:minmax(0,460px);justify-content:center;gap:16px;align-items:stretch}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column}
 .plan.hi{border-color:var(--vi);box-shadow:0 0 0 1px var(--vi)}
 .plan .tag{align-self:flex-start;font-size:13px;font-weight:600;color:#fff;background:var(--vi);border-radius:99px;padding:3px 10px;margin-bottom:12px}
@@ -139,7 +139,7 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
       <a href="#funcionalidades">Funcionalidades</a>
       <a href="#para-quem">Para quem</a>
       <a href="#telas">Por dentro</a>
-      <a href="#planos">Planos</a>
+      <a href="#planos">Preço</a>
       <a href="#duvidas">Dúvidas</a>
     </div>
     <div class="act">
@@ -255,11 +255,11 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
 <section class="band" id="planos">
   <div class="in">
     <div class="head">
-      <h2>Planos para cada fase da loja</h2>
-      <p class="lead">Teste 15 dias grátis com todos os recursos e sem cartão. Depois escolha o plano e pague por Pix ou cartão, sem fidelidade.</p>
+      <h2>Um plano com tudo o que a sua loja precisa</h2>
+      <p class="lead">Teste 15 dias grátis com todos os recursos e sem cartão. Depois, pague por Pix ou cartão, sem fidelidade.</p>
     </div>
     <div class="plans" id="plans"></div>
-    <p class="note">No plano anual você paga 12 meses com 15% de desconto.</p>
+    <p class="note" style="text-align:center">No plano anual você paga 12 meses com 15% de desconto.</p>
   </div>
 </section>
 
@@ -325,12 +325,13 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
     `<div class="f"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
 
   const plans = [
-    ['Essencial','R$ 199,90','R$ 2.038,98',false,'',['PDV completo','Estoque em tempo real','Catálogo e precificação','Clientes e categorias','Histórico de vendas e comprovantes']],
-    ['Profissional','R$ 249,90','R$ 2.548,98',true,'R$ 199,90',['Tudo do Essencial','Comandas simultâneas','Canais de venda (balcão, iFood e outros)','Usuários e operadores de caixa','Histórico com filtros avançados','Suporte prioritário']],
-    ['Premium','R$ 299,90','R$ 3.058,98',false,'',['Tudo do Profissional','Sugestão inteligente de reposição','Custos fixos e vencimentos','Metas de vendas','Relatórios de faturamento','Suporte VIP']]
+    // Planos Essencial e Premium escondidos por enquanto (17/12/2026): só o Profissional é vendido.
+    // ['Essencial','R$ 199,90','R$ 2.038,98',false,'',['PDV completo','Estoque em tempo real','Catálogo e precificação','Clientes e categorias','Histórico de vendas e comprovantes']],
+    ['Profissional','R$ 249,90','R$ 2.548,98',true,'R$ 199,90',['Caixa (PDV) completo, com vale-troca','Comandas simultâneas por mesa ou balcão','Kits e combos, como o Copão de Gin','Estoque em tempo real e sugestão de reposição','Metas de vendas com dias sem meta','Compras, fornecedores e custos fixos','Canais de venda (balcão, iFood e outros)','Usuários e operadores de caixa','Suporte pelo WhatsApp']],
+    // ['Premium','R$ 299,90','R$ 3.058,98',false,'',['Tudo do Profissional','Sugestão inteligente de reposição','Custos fixos e vencimentos','Metas de vendas','Relatórios de faturamento','Suporte VIP']]
   ];
   document.getElementById('plans').innerHTML = plans.map(([n,p,a,hi,lc,l]) =>
-    `<div class="plan${hi?' hi':''}">${hi?'<span class="tag">Recomendado</span>':''}<h3>${n}</h3>
+    `<div class="plan${hi?' hi':''}">${hi?'<span class="tag">Tudo incluído</span>':''}<h3>${n}</h3>
      ${lc?`<div class="launch">Preço de lançamento</div><div class="price">${lc}<span> /mês nos 3 primeiros meses</span></div><div class="yr">depois ${p}/mês · ou ${a} por ano</div>`:`<div class="price">${p}<span> /mês</span></div><div class="yr">ou ${a} por ano</div>`}
      <ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>
      <a class="btn ${hi?'p':'g'}" href="https://app.vegasistema.com.br/register">Testar 15 dias grátis</a></div>`).join('');
@@ -339,7 +340,7 @@ footer .sp{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
     ['Preciso instalar alguma coisa?','Não. O Vega roda no navegador: é só entrar em app.vegasistema.com.br no computador do caixa.'],
     ['Funciona com mais de um caixa ou funcionário?','Sim. Você convida a equipe por e-mail e define quem é administrador, gerente ou operador de caixa.'],
     ['Consigo trazer meus produtos de uma planilha?','Sim, dá para importar produtos por planilha e depois ajustar tamanhos, cores e preços na tela.'],
-    ['Como funciona o pagamento da assinatura?','Depois dos 15 dias grátis, você escolhe o plano e paga por Pix ou cartão, direto no sistema, mensal ou anual. Sem fidelidade: cancele quando quiser.'],
+    ['Como funciona o pagamento da assinatura?','Depois dos 15 dias grátis, você assina o Vega e paga por Pix ou cartão, direto no sistema, mensal ou anual. Sem fidelidade: cancele quando quiser.'],
     ['Meus dados ficam seguros?','Cada loja só acessa os próprios dados, com login individual por usuário e conexão criptografada.']
   ];
   document.getElementById('faq').innerHTML = faq.map(([q,a]) =>
